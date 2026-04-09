@@ -1,4 +1,4 @@
-package com.myfirebaseapp
+package com.myfirebaseapp2
 
 import android.app.Application
 import com.facebook.react.PackageList

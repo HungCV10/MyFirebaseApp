@@ -1,4 +1,4 @@
-package com.myfirebaseapp
+package com.myfirebaseapp2
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
